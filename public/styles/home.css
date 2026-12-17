@@ -1,0 +1,90 @@
+/* Home page */
+
+/* ===== Hero ===== */
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--canvas);
+}
+
+.hero h1 {
+  margin-bottom: 12px;
+}
+
+.hero .btn {
+  margin-top: 16px;
+}
+
+.hero-product {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: white;
+  overflow: hidden;
+}
+
+.hero-product img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+.hero-product-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+}
+
+/* ===== Features ===== */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.features h3 {
+  font-size: 0.875rem;
+}
+
+.features p {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+/* ===== Categories ===== */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+}
+
+.categories .btn {
+  color: var(--text);
+}
+
+/* ===== Sell banner ===== */
+.sell-banner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.sell-banner p {
+  margin-top: 8px;
+}

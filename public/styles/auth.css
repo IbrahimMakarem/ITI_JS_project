@@ -1,0 +1,40 @@
+/* Login / register page */
+
+.auth-box {
+  max-width: 440px;
+  margin: 28px auto;
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.auth-box h1 {
+  margin-bottom: 12px;
+  font-size: 1.75rem;
+}
+
+/* ===== Login / Register tabs ===== */
+.auth-tabs {
+  display: flex;
+  margin: 24px 0;
+  padding: 4px;
+  border-radius: var(--radius);
+  background-color: var(--canvas);
+}
+
+.auth-tabs button {
+  flex: 1;
+  min-height: 44px;
+  border: none;
+  border-radius: var(--radius);
+  background: none;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.auth-tabs button.active {
+  background-color: white;
+  color: var(--orange-dark);
+}

@@ -1,0 +1,29 @@
+/* All products page */
+
+main h1 {
+  margin-bottom: 12px;
+}
+
+/* ===== Filters ===== */
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+  margin-bottom: 20px;
+  padding: 20px 20px 6px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--canvas);
+}
+
+/* ===== Pagination ===== */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 36px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sign in | Nest</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/imgs/logo.svg" />
+    <link rel="stylesheet" href="/styles/main.css" />
+    <link rel="stylesheet" href="/styles/auth.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="top-bar">Good finds. Great prices. A little something for everyone.</p>
+      <div class="container header-main">
+        <a href="/index.html" class="logo">
+          <img src="/assets/imgs/logo.svg" alt="" width="20" height="20" />
+          Nest
+        </a>
+        <form class="search-form" action="/pages/products.html">
+          <input type="search" name="q" placeholder="Search for your next great find..." />
+          <button class="btn btn-main">Search</button>
+        </form>
+        <div class="header-links">
+          <a href="/pages/auth.html" id="login-link">Sign in</a>
+          <a href="/pages/dashboard.html" id="account-link" class="hidden">My account</a>
+          <a href="/pages/admin.html" id="admin-link" class="hidden">Admin</a>
+          <button id="logout-btn" class="btn hidden">Logout</button>
+          <a href="/pages/cart.html">Cart <span id="cart-count" class="cart-count">0</span></a>
+        </div>
+      </div>
+      <nav class="container category-nav">
+        <a href="/pages/products.html">All Products</a>
+        <a href="/pages/products.html?category=electronics">Electronics</a>
+        <a href="/pages/products.html?category=fashion">Fashion</a>
+        <a href="/pages/products.html?category=home">Home</a>
+        <a href="/pages/products.html?category=sports">Sports</a>
+        <a href="/pages/products.html?category=books">Books</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="auth-box">
+        <h1 id="auth-title">Welcome to your Nest.</h1>
+        <p class="muted">Your next great find is just around the corner.</p>
+
+        <div class="auth-tabs">
+          <button id="login-tab" class="active">Login</button>
+          <button id="register-tab">Register</button>
+        </div>
+
+        <!-- auth.js shows the name field only when registering -->
+        <form id="auth-form">
+          <label id="name-label">
+            Full name
+            <input type="text" id="name" placeholder="Your name" />
+          </label>
+          <label>
+            Email address
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="password" placeholder="Your password" required />
+          </label>
+          <button type="submit" id="submit-btn" class="btn btn-main full">Sign in</button>
+        </form>
+        <p id="auth-message" class="message"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div>
+          <a href="/index.html" class="footer-logo">nest<span>.</span></a>
+          <p>Good finds. Independent sellers.<br />A better kind of everyday marketplace.</p>
+        </div>
+        <div>
+          <h3>Discover</h3>
+          <a href="/pages/products.html">Shop all products</a>
+          <a href="/pages/cart.html">Your shopping cart</a>
+        </div>
+        <div>
+          <h3>Your Nest</h3>
+          <a href="/pages/dashboard.html">Seller dashboard</a>
+          <a href="/pages/auth.html">Your account</a>
+        </div>
+      </div>
+      <p class="container copyright">&copy; 2026 Nest Marketplace. ITI JavaScript Project.</p>
+    </footer>
+
+    <script src="/scripts/common.js"></script>
+    <script src="/scripts/auth.js"></script>
+  </body>
+</html>
